@@ -4,7 +4,7 @@
 
 ## 文件目录
 
-* [story-outline.md](./story-outline.md) — 《慢火翻红》10 集完整工业标准故事大纲（含 Logline、三层中心问题、人物卡、五节拍与四段呼应、10 集因果分集大纲及连贯性自查总表）
+* [story-outline.md](./story-outline.md) — 《慢火翻红》10 集完整正式故事大纲（含 Logline、三层中心问题、人物卡、核心节拍与呼应结构、10 集分集故事大纲）
 
 ## 核心主题
 
