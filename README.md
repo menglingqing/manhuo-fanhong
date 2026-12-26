@@ -5,6 +5,7 @@
 ## 文件目录
 
 * [story-outline.md](./story-outline.md) — 《慢火翻红》10 集完整正式故事大纲（含 Logline、三层中心问题、人物卡、核心节拍与呼应结构、10 集分集故事大纲）
+* [postmortem-ep01.md](./postmortem-ep01.md) — EP01 试制成片实战复盘笔记（成片观感诊断、纸面与视频落差根因、可复用的短剧创作 5 条铁律）
 
 ## 核心主题
 
