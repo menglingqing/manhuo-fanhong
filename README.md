@@ -6,7 +6,6 @@
 
 * [story-outline.md](./story-outline.md) — 《慢火翻红》10 集完整正式故事大纲（含 Logline、三层中心问题、人物卡、核心节拍与呼应结构、10 集分集故事大纲）
 * [postmortem-ep01.md](./postmortem-ep01.md) — EP01 试制成片实战复盘笔记（成片观感诊断、纸面与视频落差根因、可复用的短剧创作 5 条铁律）
-* [aigc-workflow-sop.md](./aigc-workflow-sop.md) — 可长期跨项目复用的《AIGC 短片创作标准工作流（SOP）》（导演制 5 阶段流水线、阶段锁稿门禁与开片速查清单）
 
 ## 核心主题
 
